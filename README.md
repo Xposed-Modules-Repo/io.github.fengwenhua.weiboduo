@@ -34,12 +34,13 @@
 
 ## 版本发布说明
 
-**最新更新 · 0.1.109 · 2026-12-23（北京时间）**
+**最新更新 · 0.1.110 · 2026-12-23（北京时间）**
 
-- 改善首页首次切换个人页、发现、消息和视频的导航响应。
-- 冷入口到位后保持选中色，原生标签加载期间反馈连续，快速点按与拖选行为同步改善。
+- 补全「关于 → 本作者的其他 Duo 模块」，可查看小红书、酷安、微博、虎扑和小黑盒的介绍并打开各自公开仓库。
+- 当前产品单独标记，避免重复条目。
+- 补齐 LSPosed 模块仓库的公开简介，满足模块搜索收录要求。
 
-[下载 0.1.109 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.weiboduo/releases/tag/110-0.1.109)
+[下载 0.1.110 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.weiboduo/releases/tag/111-0.1.110)
 
 [查看完整版本更新记录](CHANGELOG.md)
 

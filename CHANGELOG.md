@@ -1,5 +1,18 @@
 # 微博 Duo 更新记录
 
+## 0.1.145
+
+2027-01-01 · 公开正式发行
+
+- 外屏竖屏可在右栏切换首页频道和消息分类，未读角标跟随对应按钮。
+- 改善图集、视频、评论窗口进出及看图返回时的抖动，修复倒竖详情顶部留白。
+- 调整横屏消息和设置列表的镜头避让，减少屏蔽设置和网页列表底部的空白。
+- 外屏正竖和倒竖默认使用右侧导航。需要底栏时，可在「常规」关闭「外屏竖屏右侧栏」。
+- 按住导航项即可预览，松手再切页。改善慢拖和跨多个标签点按时的停顿。
+- 新增默认开启的「弱化背景对比」，并在关于页加入微信 Duo。
+
+[下载 0.1.145 正式版 APK](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.weiboduo/releases/download/146-0.1.145/WeiboDuo-0.1.145.apk) · [SHA-256 校验文件](https://github.com/Xposed-Modules-Repo/io.github.fengwenhua.weiboduo/releases/download/146-0.1.145/SHA256SUMS)
+
 ## 0.1.111
 
 2026-12-24 · 公开正式发行
